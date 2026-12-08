@@ -1,4 +1,10 @@
+### Maven ###
+target/
+dependency-reduced-pom.xml
+
 ### IntelliJ IDEA ###
+.idea/
+*.iml
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
@@ -28,3 +34,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### FinTrack runtime state ###
+config/config.properties
+data/expenses.json
