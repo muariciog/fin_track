@@ -4,7 +4,7 @@ import com.formdev.flatlaf.FlatDarkLaf;
 import com.mguatibonza.fintrack.presenter.Presenter;
 
 public class Run {
-    public static void main() {
+    public static void main(String[] args) {
         FlatDarkLaf.setup();
         new Presenter();
     }
