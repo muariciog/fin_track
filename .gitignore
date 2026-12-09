@@ -38,3 +38,6 @@ bin/
 ### FinTrack runtime state ###
 config/config.properties
 data/expenses.json
+
+### Legacy local JARs (managed by Maven) ###
+lib/

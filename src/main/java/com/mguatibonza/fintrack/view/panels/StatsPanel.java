@@ -1,6 +1,6 @@
 package com.mguatibonza.fintrack.view.panels;
 
-import com.mguatibonza.fintrack.Interfaces.IPresenter;
+import com.mguatibonza.fintrack.interfaces.IPresenter;
 import com.mguatibonza.fintrack.enums.SortCriteria;
 import com.mguatibonza.fintrack.enums.TransactionType;
 

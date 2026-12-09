@@ -1,4 +1,4 @@
-package com.mguatibonza.fintrack.Interfaces;
+package com.mguatibonza.fintrack.interfaces;
 
 import com.mguatibonza.fintrack.model.Transaction;
 

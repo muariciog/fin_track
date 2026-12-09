@@ -1,6 +1,6 @@
 package com.mguatibonza.fintrack.view.frames;
 
-import com.mguatibonza.fintrack.Interfaces.IPresenter;
+import com.mguatibonza.fintrack.interfaces.IPresenter;
 import com.mguatibonza.fintrack.model.Transaction;
 import com.mguatibonza.fintrack.view.dialogs.LanguageSelectionDialog;
 import com.mguatibonza.fintrack.view.panels.MainPanel;

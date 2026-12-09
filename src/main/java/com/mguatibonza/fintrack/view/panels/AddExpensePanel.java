@@ -1,14 +1,12 @@
 package com.mguatibonza.fintrack.view.panels;
 
-import com.mguatibonza.fintrack.Interfaces.IPresenter;
+import com.mguatibonza.fintrack.interfaces.IPresenter;
 import com.mguatibonza.fintrack.enums.TransactionType;
-import com.mguatibonza.fintrack.model.Transaction;
 import org.jdatepicker.JDatePicker;
 import org.jdatepicker.LocalDateModel;
 
 import javax.swing.*;
 import java.awt.*;
-import java.sql.Date;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.HashMap;

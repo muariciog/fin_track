@@ -2,7 +2,7 @@ package com.mguatibonza.fintrack.persistence;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
-import com.mguatibonza.fintrack.Interfaces.IPersistence;
+import com.mguatibonza.fintrack.interfaces.IPersistence;
 import com.mguatibonza.fintrack.model.Transaction;
 
 import java.io.File;

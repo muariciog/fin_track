@@ -1,7 +1,7 @@
 package com.mguatibonza.fintrack.presenter;
 
-import com.mguatibonza.fintrack.Interfaces.IPersistence;
-import com.mguatibonza.fintrack.Interfaces.IPresenter;
+import com.mguatibonza.fintrack.interfaces.IPersistence;
+import com.mguatibonza.fintrack.interfaces.IPresenter;
 import com.mguatibonza.fintrack.enums.SortCriteria;
 import com.mguatibonza.fintrack.enums.TransactionType;
 import com.mguatibonza.fintrack.model.ExpenseManager;

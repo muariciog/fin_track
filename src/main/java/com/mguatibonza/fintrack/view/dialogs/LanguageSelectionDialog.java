@@ -1,6 +1,6 @@
 package com.mguatibonza.fintrack.view.dialogs;
 
-import com.mguatibonza.fintrack.Interfaces.IPresenter;
+import com.mguatibonza.fintrack.interfaces.IPresenter;
 
 import javax.swing.*;
 import java.awt.*;
